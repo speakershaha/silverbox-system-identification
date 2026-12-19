@@ -1,0 +1,29 @@
+name: Offline synthetic regression
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Check Python 3.12 and Node.js 24, then test offline
+        shell: bash
+        run: |
+          set -euo pipefail
+          for bin in "${RUNNER_TOOL_CACHE}"/node/24.*/x64/bin; do
+            if [[ -x "$bin/node" ]]; then
+              export PATH="$bin:$PATH"
+              break
+            fi
+          done
+          python3.12 -ISB -c 'import sys; print(sys.version); sys.exit(0 if sys.version_info[:2] == (3, 12) else 1)'
+          node -e 'console.log(process.version); process.exit(process.versions.node.split(".")[0] === "24" ? 0 : 1)'
+          python3.12 -ISB test.py

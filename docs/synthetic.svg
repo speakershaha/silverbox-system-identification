@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" role="img" aria-labelledby="title desc">
+<title id="title">Does output feedback always lower error?</title>
+<desc id="desc">Synthetic held-out errors on a logarithmic scale. After simulation fitting, free run beats one-step prediction.</desc>
+<rect width="920" height="380" rx="16" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="34" font-size="13" fill="#486277" font-weight="700" text-anchor="start">SYNTHETIC     /     950 SCORED SAMPLES</text>
+<text x="30" y="74" font-size="27" fill="#132f45" font-weight="700" text-anchor="start">The error ordering reverses after fitting for simulation</text>
+<text x="30" y="112" font-size="15" fill="#486277" font-weight="700" text-anchor="start">Model</text>
+<text x="234" y="112" font-size="15" fill="#486277" font-weight="400" text-anchor="start">RMSE in mV  ·  log scale  ·  lower is better</text>
+<circle cx="673" cy="107" r="7" fill="#235396"/>
+<text x="688" y="112" font-size="15" fill="#235396" font-weight="700" text-anchor="start">One step</text>
+<rect x="796" y="101" width="12" height="12" fill="#b4451b"/>
+<text x="817" y="112" font-size="15" fill="#b4451b" font-weight="700" text-anchor="start">Free run</text>
+<rect x="16" y="239" width="888" height="56" rx="8" fill="#e4f3ef"/>
+<path d="M234.00 130v165" stroke="#c8d6df" stroke-dasharray="3 4"/>
+<text x="234.00" y="318" font-size="15" fill="#486277" font-weight="400" text-anchor="middle">0.01</text>
+<path d="M363.00 130v165" stroke="#c8d6df" stroke-dasharray="3 4"/>
+<text x="363.00" y="318" font-size="15" fill="#486277" font-weight="400" text-anchor="middle">0.1</text>
+<path d="M492.00 130v165" stroke="#c8d6df" stroke-dasharray="3 4"/>
+<text x="492.00" y="318" font-size="15" fill="#486277" font-weight="400" text-anchor="middle">1</text>
+<path d="M621.00 130v165" stroke="#c8d6df" stroke-dasharray="3 4"/>
+<text x="621.00" y="318" font-size="15" fill="#486277" font-weight="400" text-anchor="middle">10</text>
+<text x="30" y="161" font-size="18" fill="#132f45" font-weight="700" text-anchor="start">Linear ridge</text>
+<path d="M549.61 155H597.02" stroke="#8ca4b2" stroke-width="3"/>
+<circle cx="549.61" cy="155" r="7" fill="#235396"/>
+<rect x="591.02" y="149" width="12" height="12" fill="#b4451b"/>
+<text x="758" y="161" font-size="18" fill="#235396" font-weight="700" text-anchor="end">2.79625</text>
+<text x="884" y="161" font-size="18" fill="#b4451b" font-weight="700" text-anchor="end">6.51839</text>
+<text x="30" y="217" font-size="18" fill="#132f45" font-weight="700" text-anchor="start">Nonlinear ridge</text>
+<path d="M456.47 211H505.53" stroke="#8ca4b2" stroke-width="3"/>
+<circle cx="456.47" cy="211" r="7" fill="#235396"/>
+<rect x="499.53" y="205" width="12" height="12" fill="#b4451b"/>
+<text x="758" y="217" font-size="18" fill="#235396" font-weight="700" text-anchor="end">0.53039</text>
+<text x="884" y="217" font-size="18" fill="#b4451b" font-weight="700" text-anchor="end">1.27322</text>
+<text x="30" y="273" font-size="18" fill="#132f45" font-weight="700" text-anchor="start">Simulation fit</text>
+<path d="M283.23 267H248.62" stroke="#8ca4b2" stroke-width="3"/>
+<circle cx="283.23" cy="267" r="7" fill="#235396"/>
+<rect x="242.62" y="261" width="12" height="12" fill="#b4451b"/>
+<text x="758" y="273" font-size="18" fill="#235396" font-weight="700" text-anchor="end">0.02408</text>
+<text x="884" y="273" font-size="18" fill="#b4451b" font-weight="700" text-anchor="end">0.01298</text>
+<text x="30" y="357" font-size="16" fill="#486277" font-weight="400" text-anchor="start">Same held-out drive  /  50 initial outputs  /  seed 106  /  no measured data</text>
+</g>
+</svg>

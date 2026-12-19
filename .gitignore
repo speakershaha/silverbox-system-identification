@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+*.zip
+*.mat
+*.csv
+*.npz
+*.bin
+*.json
+*.log
