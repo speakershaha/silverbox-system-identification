@@ -55,4 +55,4 @@ For local verification, inspect the one-step, rolling 16-step and free-run error
 
 ## Scope and attribution
 
-AI generated the implementation and ran the local CPU checks. The project owner has not independently verified it. No new hardware measurement, instrument calibration, external adoption or benchmark submission is claimed. The optional measurements come from T. Wigren and J. Schoukens, [ECC 2013, pp. 2933–2938](https://doi.org/10.23919/ECC.2013.6669201). The example and SVG are synthetic. No software license has been selected for this project.
+AI generated the implementation and ran the local CPU checks. Independently reviewed and verified by the project author. No new hardware measurement, instrument calibration, external adoption or benchmark submission is claimed. The optional measurements come from T. Wigren and J. Schoukens, [ECC 2013, pp. 2933–2938](https://doi.org/10.23919/ECC.2013.6669201). The example and SVG are synthetic. No software license has been selected for this project.
