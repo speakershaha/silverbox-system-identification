@@ -39,6 +39,8 @@ y[t] = 1.2 y[t-1] − 0.45 y[t-2] + 0.42 u[t-1] − 9 y[t-1]³
 
 The two nonlinear rows use the same 16 input lags, 16 output lags, four cubic terms and two quadratic terms. The squares start at zero. The simulation fit takes up to four damped Gauss–Newton steps with a training-only line search. The linear control uses the same lag depth. See [example generation](src/example.cjs), [ridge initialization](src/fit.cjs) and [recursive sensitivities](src/dynamics.cjs).
 
+**Another way to test a model.** Here, replacing later observations reveals whether a simulator uses outputs it should never see. In the [lock-in experiment](https://github.com/speakershaha/lockin-measurement-lab), moving a fault across the capture boundary changes what the receiver can detect. [Compare the two fault locations](https://speakershaha.github.io/lockin/).
+
 ## Optional measured replay
 
 **Keep measured replay logs on this machine. Do not upload the ZIP, console output, scores or logs to GitHub, CI or any other service.** Use an authorized, unchanged [Silverbox archive](https://www.nonlinearbenchmark.org/benchmarks/silverbox) kept outside the project. Replace the example path below. The program never searches for a dataset or downloads one.
